@@ -2,9 +2,10 @@
 
 A habit, focus and wellness tracker with a **Liquid Glass** inspired interface. It is a single HTML file with no build step and no dependencies. Your data stays in your browser.
 
-> ## Section Name
-<p align="center">
-  <img src="streak-repo/schreenshot.png" alt="Screenshot" width="700">
+> <p align="center">
+  <img src="schreenshot.png" alt="Screenshot" width="700">
+</p>
+
 </p>
 
 >
