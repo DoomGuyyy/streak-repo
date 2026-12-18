@@ -93,4 +93,4 @@ Plain HTML, CSS and JavaScript. No frameworks, no build tools.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+Distributed under the **MIT License**. See [`LICENSE`](LICENSE) for more information
