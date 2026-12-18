@@ -2,8 +2,10 @@
 
 A habit, focus and wellness tracker with a **Liquid Glass** inspired interface. It is a single HTML file with no build step and no dependencies. Your data stays in your browser.
 
-> <p align="center">
-  <img src="schreenshot.png" alt="Screenshot" width="700">
+> <h3 align="center">✨ <i>Interface & Dashboard Overview</i> ✨</h3>
+
+<p align="center">
+  <img src="schreenshot.png" alt="Streak App UI Overview" width="100%">
 </p>
 
 </p>
