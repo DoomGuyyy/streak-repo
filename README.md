@@ -2,7 +2,11 @@
 
 A habit, focus and wellness tracker with a **Liquid Glass** inspired interface. It is a single HTML file with no build step and no dependencies. Your data stays in your browser.
 
-> Add a screenshot or GIF here: save it as `docs/schreenshot.png` and uncomment the line below.
+> ## Section Name
+<p align="center">
+  <img src="docs/screenshot.ping" alt="Screenshot" width="700">
+</p>
+
 >
 > <!-- ![Streak screenshot](docs/screenshot.png) -->
 
