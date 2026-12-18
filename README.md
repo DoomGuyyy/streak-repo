@@ -4,7 +4,7 @@ A habit, focus and wellness tracker with a **Liquid Glass** inspired interface. 
 
 > ## Section Name
 <p align="center">
-  <img src="docs/screenshot.ping" alt="Screenshot" width="700">
+  <img src="streak-repo/schreenshot.png" alt="Screenshot" width="700">
 </p>
 
 >
